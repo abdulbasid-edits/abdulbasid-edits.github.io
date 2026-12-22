@@ -1,52 +1,39 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Abdul Basid — Documentary Video Editor</title>
-<style>
-*{box-sizing:border-box}body{margin:auto;background:#101211;color:#f5f3ea;font-family:Arial,sans-serif;max-width:1550px;padding:0 5vw}a{color:inherit;text-decoration:none}header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:18px}header,footer{padding:24px 0;border-bottom:1px solid #404240}strong{font-size:26px;letter-spacing:-1px}i,.lime{color:#d9fd60}nav,small,.tag,button{font:12px monospace;text-transform:uppercase;letter-spacing:1px}section{padding:5vw 0}#intro{display:grid;grid-template-columns:1fr 47%;align-items:center;gap:4vw}h1{font-size:clamp(58px,8.4vw,135px);letter-spacing:-.08em;line-height:.89;margin:26px 0}p{font-size:18px;line-height:1.55;color:#bebfb9;max-width:470px}a.cta{display:inline-block;background:#d9fd60;color:#121411;border-radius:40px;padding:16px 24px;margin-top:14px;font-weight:bold}.art{display:flex;gap:9px;align-items:center;overflow:hidden}.art img{display:block;width:49%;border-radius:5px}.art img:first-child{margin-bottom:15%}.art img:last-child{margin-top:15%}#frames{border-top:1px solid #454843}h2{font-size:clamp(36px,5vw,80px);letter-spacing:-.06em;margin:14px 0}.gallery{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6vw;align-items:center;margin-top:30px}#photo{width:100%;max-height:75vh;object-fit:contain;background:#191c1a;border-radius:6px}button{cursor:pointer;background:transparent;padding:12px;color:inherit;border:1px solid #62655a;border-radius:6px}button:hover,button[aria-current=true]{border-color:#d9fd60;color:#d9fd60}#rail{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:24px 0}#rail button{padding:2px}#rail img{display:block;width:100%;border-radius:4px}h3{font-size:30px;letter-spacing:-1px;margin:20px 0 0}footer{border-top:1px solid #404240;font-size:14px}a:hover{opacity:.8}@media(max-width:730px){#intro,.gallery{grid-template-columns:1fr}section{padding:40px 0}#photo{max-height:55vh}.art{margin-top:15px}nav{font-size:10px;gap:10px}strong{font-size:20px}header{flex-wrap:wrap}footer{flex-wrap:wrap}}
-</style>
-<style>
-html{scroll-behavior:smooth}body{background:radial-gradient(ellipse at 80% 8%,#263831,transparent 38%),#0c100f}header strong:before{content:"◩";margin-right:10px;color:#d9fd60}
-h1{font-size:clamp(74px,10vw,154px);line-height:.84;margin:34px 0}
-h1 span{display:block;animation:enter .8s ease-out both}h1 span+span{animation-delay:.14s}
-@keyframes enter{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
-#intro p{max-width:410px}.cta:hover{box-shadow:0 8px 32px #d9fd6033}
-.deck{position:relative;aspect-ratio:1;background:repeating-radial-gradient(circle,transparent 0 11%,#b1d3b526 11.1% 11.3%,transparent 11.5% 15%);display:grid;place-items:center}
-.deck img{position:absolute;width:45%;border-radius:12px;box-shadow:0 14px 38px #0009;border:1px solid #ffffff40;animation:drift 5s ease-in-out infinite alternate}
-.deck img:first-child{transform:translateX(-47%) rotate(-12deg);animation-delay:-3s}
-.deck img:nth-child(2){transform:translateX(47%) rotate(12deg);animation-delay:-5s}
-.deck img:nth-child(3){transform:rotate(-2deg);width:49%}
-@keyframes drift{from{translate:0 -2%}to{translate:0 2%}}
-.deck a{z-index:1;border-radius:50%;background:#d9fd60;color:#101211;width:17%;aspect-ratio:1;display:grid;place-items:center;font-size:clamp(23px,3vw,42px);padding-left:1%;transition:scale .25s}
-.deck a:hover{scale:1.12;opacity:1}
-.strip{overflow:hidden;border-block:1px solid #62705c;padding:8px 0}.tape{display:flex;width:max-content;animation:travel 30s linear infinite}
-.tape span{padding:12px 0;white-space:nowrap;color:#d9fd60;font:14px monospace;letter-spacing:2px}
-@keyframes travel{to{transform:translateX(-50%)}}
-.reels{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:960px;margin:32px auto}
-article{background:#19201f;padding:14px;border:1px solid #36433e;border-radius:20px;min-width:0}
-iframe{width:100%;border:none;border-radius:10px;background:#fff;display:block;aspect-ratio:9/16;height:auto;min-height:540px}
-article .row{padding:6px 4px 16px;font-size:14px}article a{display:block;padding:16px 2px 4px;color:#d9fd60}
-#motion{font-size:11px}#photo{aspect-ratio:9/16;justify-self:center;width:auto;max-width:100%}
-body.still *{animation:none!important}
-@media(max-width:730px){.reels{grid-template-columns:1fr}.deck{margin-top:26px}h1{font-size:23vw}nav{gap:8px}article{padding:8px}.row{gap:6px}#motion{padding:7px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}#motion{display:none}}
-</style>
-<header id="top"><strong>Abdul Basid<i>.</i></strong><nav><a href="#reels">Reels</a><a href="#frames">Process</a><button id="motion">Ⅱ Motion</button></nav></header>
-<main><section id="intro"><div><small class="lime">● &nbsp; Documentary video editor</small><h1><span>Abdul</span><span>Basid<i>.</i></span></h1><p>I cut short documentaries in DaVinci Resolve, bringing archival images, animated type and sound together.</p><a class="cta" href="#reels">▶ &nbsp; Watch my reels</a></div>
-<div class="deck"><img src="shot22.jpg" alt=""><img src="shot112.jpg" alt=""><img src="shot322.jpg" alt="A magnifying glass over a sketch of D.B. Cooper"><a href="#reels" aria-label="Go to reel previews">▶</a></div></section>
-<div class="strip" aria-hidden="true"><div class="tape"><span>FILM EDITING &nbsp; ✳ &nbsp; FUSION &nbsp; ✳ &nbsp; MOTION GRAPHICS &nbsp; ✳ &nbsp; FAIRLIGHT &nbsp; ✳ &nbsp; SOUND DESIGN &nbsp; ✳ &nbsp; </span><span>FILM EDITING &nbsp; ✳ &nbsp; FUSION &nbsp; ✳ &nbsp; MOTION GRAPHICS &nbsp; ✳ &nbsp; FAIRLIGHT &nbsp; ✳ &nbsp; SOUND DESIGN &nbsp; ✳ &nbsp; </span><span>FILM EDITING &nbsp; ✳ &nbsp; FUSION &nbsp; ✳ &nbsp; MOTION GRAPHICS &nbsp; ✳ &nbsp; FAIRLIGHT &nbsp; ✳ &nbsp; SOUND DESIGN &nbsp; ✳ &nbsp; </span><span>FILM EDITING &nbsp; ✳ &nbsp; FUSION &nbsp; ✳ &nbsp; MOTION GRAPHICS &nbsp; ✳ &nbsp; FAIRLIGHT &nbsp; ✳ &nbsp; SOUND DESIGN &nbsp; ✳ &nbsp; </span></div></div>
-<section id="reels"><small class="lime">01 &nbsp; / &nbsp; Short form</small><h2>Selected reels</h2><div class="reels"><article><div class="row"><small class="lime">REEL 01</small>@ruxo__7</div><iframe title="Instagram reel 1 from ruxo__7" src="https://www.instagram.com/reel/DhFsft3S2Th/embed/" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe><a href="https://www.instagram.com/reel/DhFsft3S2Th/" target="_blank" rel="noopener noreferrer">Watch on Instagram ↗</a></article><article><div class="row"><small class="lime">REEL 02</small>@ruxo__7</div><iframe title="Instagram reel 2 from ruxo__7" src="https://www.instagram.com/reel/DhCxgH9yvF0/embed/" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe><a href="https://www.instagram.com/reel/DhCxgH9yvF0/" target="_blank" rel="noopener noreferrer">Watch on Instagram ↗</a></article></div></section><section id="frames"><small class="lime">02 &nbsp; / &nbsp; Vertical documentary &nbsp; · &nbsp; Frame study</small><h2>The D.B. Cooper mystery</h2>
-<div class="gallery"><img id="photo" src="shot290.jpg" alt="Newspaper and aircraft on a wooden surface"><div><div class="row"><span class="tag lime" id="counter"></span><div><button id="play">▶ Play stills</button> <button id="prev" aria-label="Previous still">←</button> <button id="next" aria-label="Next still">→</button></div></div><div aria-live="polite"><h3 id="title"></h3><p id="note"></p></div><div id="rail"></div><small>Choose a still to inspect the sequence</small></div></div></section></main>
-<footer id="tools"><strong>Abdul Basid<i>.</i></strong>DaVinci Resolve &nbsp; / &nbsp; Fusion &nbsp; / &nbsp; Fairlight<a href="#top">Back to top ↑</a></footer>
-<script>
-const shots=[22,60,112,156,290,322,377],el=id=>document.getElementById(id);
-const beats=[['Establish the flight','A figure in the foreground gives the viewer a sightline to the aircraft above the ridge.'],['The ransom','The amount fills the vertical frame before the banknote enters. A pale grid and black type separate the explanation from the landscape.'],['Examine the evidence','The camera moves from a model aircraft and a newspaper to the sketch in the notebook. The magnifying glass draws attention to the face.'],['Reset the timeline','A single year and a red rule replace the crowded desk. The wood texture keeps the two shots connected.']];
-let index=4;function show(i){index=(i+shots.length)%shots.length;let [title,note]=beats[Math.floor(index/2)];el('title').textContent=title;el('note').textContent=note;el('counter').textContent='Still 0'+(index+1)+' / 07';el('photo').src='shot'+shots[index]+'.jpg';if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!document.body.classList.contains('still'))el('photo').animate([{opacity:.6,transform:'scale(.975)'},{opacity:1,transform:'scale(1)'}],350);el('photo').alt=title+' — still '+(index+1);Array.from(el('rail').children).forEach((b,j)=>b.setAttribute('aria-current',j===index))}
-shots.forEach((n,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Show still '+(i+1));b.innerHTML='<img alt="" src="shot'+n+'.jpg">';b.onclick=()=>show(i);el('rail').append(b)});el('prev').onclick=()=>show(index-1);el('next').onclick=()=>show(index+1);show(4)
-
-let timer;
-function pauseSlides(){clearInterval(timer);timer=null;el('play').textContent='▶ Play stills'}
-el('motion').onclick=()=>{pauseSlides();el('motion').textContent=document.body.classList.toggle('still')?'▶ Motion':'Ⅱ Motion'};
-el('play').onclick=()=>{if(timer)return pauseSlides();show(0);el('play').textContent='Ⅱ Pause';timer=setInterval(()=>{if(index===6)return pauseSlides();show(index+1)},1650)};
-for(const n of ['rail','prev','next'])el(n).addEventListener('click',pauseSlides,true);
-document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseSlides()});
-</script></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abdul Basid — Video Editor & Motion Designer</title>
+<meta name="description" content="Documentary edits, motion design and launch films by Abdul Basid">
+<link rel="stylesheet" href="studio.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23dcbb87' d='M2 36L17 4h7L9 36zm14 0L31 4h7L23 36z'/%3E%3C/svg%3E">
+</head><body id="top">
+<header><a class="brand" href="#top"><b></b>Abdul Basid</a><nav><a href="#work">Work</a><a href="#reels">Reels</a><a href="#process">Process</a><a href="#resume">Résumé</a></nav><a class="contact" href="mailto:a.basid0987@gmail.com">Get in touch ↗</a></header>
+<main>
+<section class="intro"><div class="copy"><small>Video editor & motion designer</small>
+<h1><span>Abdul</span><span><i>Basid</i></span></h1>
+<p>Documentaries and product films shaped by rhythm, type and sound</p>
+<a class="pill" href="#work">Explore work <span>↓</span></a><a class="cvlink" href="#resume">Résumé ↘</a><a class="quick" href="#reels">Reels ↓</a></div>
+<div class="player"><div class="stage">
+<video muted playsinline preload="metadata" poster="RedBull.jpg" src="RedBull-Launch-Video.mp4"></video>
+<video muted playsinline preload="metadata" poster="Canva.jpg" src="Canva-Launch-Video.mp4"></video>
+<button class="open" aria-label="Watch full film"><span>▶</span> Watch film</button>
+</div><div class="track"><div></div></div>
+<div class="controls"><div aria-live="polite"><small id="count">01 / 02</small><strong id="label">Red Bull</strong></div>
+<div><button id="pause" aria-label="Pause motion">Ⅱ</button><button id="prev" aria-label="Previous film">←</button><button id="next" aria-label="Next film">→</button></div></div></div></section>
+<div class="band" aria-hidden="true"></div>
+<section id="work"><small>01 &nbsp; / &nbsp; Portfolio</small><h2>Selected <i>work</i></h2>
+<article class="feature reveal"><button class="cover" data-film="2" aria-label="Play The Fall of Nalanda"><img loading="lazy" src="https://i.ytimg.com/vi/9b6N12FyB6s/hqdefault.jpg" alt="The Fall of Nalanda" onerror="this.hidden=true"><span>▶</span></button>
+<div><small>Long form &nbsp; / &nbsp; Hindi</small><h3>The Fall of <i>Nalanda</i></h3><p>A documentary tracing the rise and loss of Nalanda through maps, manuscripts and the accounts of travellers</p><a class="under" href="https://youtu.be/9b6N12FyB6s" target="_blank" rel="noopener">Watch on YouTube ↗</a></div></article>
+<div class="grid">
+<article class="reveal"><button class="cover" data-film="0" aria-label="Play Red Bull"><img src="RedBull.jpg" alt="Red Bull can in a shaft of blue light"><span>▶</span></button>
+<small>Product motion &nbsp; / &nbsp; 00:22</small><h3>Red Bull</h3><p>A descent from high altitude, cut to the rhythm of a product reveal</p></article>
+<article class="reveal"><button class="cover" data-film="1" aria-label="Play Canva"><img src="Canva.jpg" alt="Canva interface animation"><span>▶</span></button>
+<small>Interface motion &nbsp; / &nbsp; 00:24</small><h3>Canva</h3><p>One design moves from a blank canvas to a campaign across multiple formats</p></article>
+</div>
+</section><section id="reels"><small>Short form &nbsp; / &nbsp; @ruxo__7</small><h2>Instagram <i>reels</i></h2><div class="grid shorts"><article><iframe title="Instagram Reel 01" src="https://www.instagram.com/reel/DhFsft3S2Th/embed/" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe><a class="under" href="https://www.instagram.com/reel/DhFsft3S2Th/" target="_blank" rel="noopener">Watch Reel 01 on Instagram ↗</a></article><article><iframe title="Instagram Reel 02" src="https://www.instagram.com/reel/DhCxgH9yvF0/embed/" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe><a class="under" href="https://www.instagram.com/reel/DhCxgH9yvF0/" target="_blank" rel="noopener">Watch Reel 02 on Instagram ↗</a></article></div>
+</section>
+<section id="process" class="reveal"><small>02 &nbsp; / &nbsp; Frame study</small><h2>Inside the <i>edit</i></h2>
+<div class="study"><div><h3>The DB Cooper mystery</h3><p>From a flight over the mountains to a suspect sketch, each cut brings the viewer closer to the evidence</p><div class="frames"></div><p id="note" aria-live="polite"></p></div>
+<img id="still" src="shot290.jpg" alt="Selected frame from the DB Cooper edit"></div></section>
+<section id="resume" class="reveal"><small>03 &nbsp; / &nbsp; Résumé</small><h2>Abdul <i>Basid</i></h2>
+<div class="grid"><div><h3>Video editor & motion designer</h3><p>18 months of editing experience in DaVinci Resolve, including work for clients</p><a href="Abdul-Basid-Resume.pdf" download class="pill">Download résumé ↓</a></div><div class="skills"><div>Editing <span>DaVinci Resolve</span></div><div>Motion graphics <span>Fusion</span></div><div>Sound design <span>Fairlight</span></div></div></div></section></main>
+<footer><small>Project enquiries</small><a href="mailto:a.basid0987@gmail.com">a.basid0987@gmail.com ↗</a><div><a href="https://www.instagram.com/ruxo__7/">Instagram ↗</a><a href="#top">Back to top ↑</a></div></footer>
+<dialog aria-label="Film player"><div class="bar"><strong></strong><button aria-label="Close film">Close ×</button></div><div class="screen"></div><a class="under" target="_blank" rel="noopener" href="https://youtu.be/9b6N12FyB6s">Watch on YouTube ↗</a></dialog>
+<script src="motion.js"></script></body></html>
