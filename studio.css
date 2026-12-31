@@ -127,15 +127,18 @@ dialog a:not([hidden]){display:inline-block;margin-top:16px}
 }
 
 /* Tools badges + YouTube Shorts */
-.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px;max-width:640px}
-.tool{display:flex;align-items:center;gap:14px;padding:16px;border:1px solid var(--rule);border-radius:8px;background:linear-gradient(150deg,rgba(236,211,160,.07),rgba(236,211,160,.015));transition:transform .7s var(--ease),border-color .5s,box-shadow .7s var(--ease)}
-.tool:hover{transform:translateY(-5px);border-color:rgba(201,163,92,.55);box-shadow:0 22px 44px rgba(0,0,0,.45)}
-.tool strong{display:block;font-family:Fraunces,Instrument,serif;font-weight:400;font-size:17px;line-height:1.2}
-.tool small{letter-spacing:.14em;margin-top:3px}
-.badge{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:12px;font:700 21px Manrope,sans-serif;letter-spacing:-.02em;box-shadow:inset 0 1px rgba(255,255,255,.25),0 12px 26px rgba(0,0,0,.45)}
-.badge.ae{background:linear-gradient(145deg,#3b1d63,#00005b);color:#d8a7ff;border:1px solid rgba(216,167,255,.4)}
-.badge.pr{background:linear-gradient(145deg,#2a1a5e,#00005b);color:#ea77ff;border:1px solid rgba(234,119,255,.35)}
-.badge.dr{background:conic-gradient(from 210deg,#e8b64c,#d95f43,#7a4fa3,#3f7fbf,#4fae7a,#e8b64c);color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6);border:1px solid rgba(236,211,160,.45)}
+#resume .tools{display:grid;grid-template-columns:1fr;gap:14px;margin-top:44px;max-width:560px}
+#resume .tool{position:relative;display:flex;align-items:center;gap:18px;padding:18px 20px;border:1px solid rgba(201,163,92,.45);border-radius:16px;background:linear-gradient(150deg,rgba(236,211,160,.14),rgba(236,211,160,.04) 55%,rgba(0,0,0,.25));box-shadow:0 18px 40px rgba(0,0,0,.5),inset 0 1px rgba(255,255,255,.08);overflow:hidden;transition:transform .7s var(--ease),border-color .5s,box-shadow .7s var(--ease)}
+#resume .tool::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,240,210,.18) 48%,transparent 62%);transform:translateX(-130%);transition:transform 1.2s var(--ease);pointer-events:none}
+#resume .tool:hover{transform:translateY(-4px);border-color:rgba(236,211,160,.9);box-shadow:0 26px 54px rgba(0,0,0,.55),0 0 0 1px rgba(201,163,92,.25)}
+#resume .tool:hover::after{transform:translateX(130%)}
+#resume .tool strong{display:block;font-family:Fraunces,Instrument,serif;font-weight:500;font-size:22px;line-height:1.15;color:var(--paper)}
+#resume .tool small{letter-spacing:.18em;margin-top:5px;color:var(--gold2)}
+#resume .badge{display:grid;place-items:center;flex:none;width:64px;height:64px;border-radius:16px;font:700 26px Manrope,sans-serif;letter-spacing:-.02em}
+#resume .badge.ae{background:linear-gradient(145deg,#1a1a6e,#00005b);color:#9999ff;border:2px solid #9999ff;box-shadow:0 0 24px rgba(153,153,255,.45),inset 0 1px rgba(255,255,255,.3)}
+#resume .badge.pr{background:linear-gradient(145deg,#2a1060,#00005b);color:#ea77ff;border:2px solid #ea77ff;box-shadow:0 0 24px rgba(234,119,255,.4),inset 0 1px rgba(255,255,255,.3)}
+#resume .badge.dr{background:conic-gradient(from 210deg,#f2c14e,#e4572e,#8e44ad,#2471a3,#229954,#f2c14e);color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.75);border:2px solid rgba(236,211,160,.85);box-shadow:0 0 24px rgba(232,182,76,.4),inset 0 1px rgba(255,255,255,.35)}
+@media(max-width:900px){#resume .tools{max-width:none}#resume .badge{width:56px;height:56px;font-size:23px;border-radius:14px}#resume .tool{padding:16px;gap:15px}#resume .tool strong{font-size:20px}}
 .subhead{margin:90px 0 44px;text-align:center}
 .ytshorts .cover.vertical{aspect-ratio:9/16;max-height:720px;margin-bottom:22px}
 .ytshorts h3{font-size:clamp(26px,2.6vw,40px);margin:12px 0 16px}
