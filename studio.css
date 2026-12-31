@@ -215,3 +215,26 @@ dialog a:not([hidden]){display:inline-block;margin-top:16px}
 .thumbcard h3{margin:10px 0 4px}
 .thumbcard p{color:var(--muted);margin:0}
 @media(max-width:900px){.thumbgrid{grid-template-columns:1fr;gap:44px}.thumbzoom{opacity:1;transform:none}}
+
+/* Stacked showcase */
+#showcase .slider{overflow:visible;border:0;box-shadow:none;background:none;padding:10px clamp(30px,6vw,96px) 84px 6px}
+#showcase .slides{aspect-ratio:16/8.4}
+#showcase .slide{border-radius:16px;overflow:hidden;border:1px solid rgba(201,163,92,.55);box-shadow:0 50px 110px rgba(0,0,0,.75);opacity:1;visibility:visible;transition:transform 1.15s var(--ease),opacity .9s var(--ease),filter .9s var(--ease);will-change:transform}
+#showcase .slide.pos0{transform:translate(0,0) rotate(0) scale(1);z-index:6;filter:none}
+#showcase .slide.pos1{transform:translate(28px,20px) rotate(1.7deg) scale(.97);z-index:5;filter:brightness(.72)}
+#showcase .slide.pos2{transform:translate(54px,40px) rotate(3.4deg) scale(.94);z-index:4;filter:brightness(.55)}
+#showcase .slide.pos3{transform:translate(78px,58px) rotate(5deg) scale(.91);z-index:3;filter:brightness(.42)}
+#showcase .slide.pos4{transform:translate(100px,74px) rotate(6.4deg) scale(.88);z-index:2;filter:brightness(.32);opacity:.85}
+#showcase .slide.leaving{transform:translate(-9%,-4%) rotate(-5deg) scale(.96);z-index:7;opacity:0;filter:brightness(1.05)}
+#showcase .slide:not(.pos0) .slidecap{opacity:0}
+#showcase .slidecap{transition:opacity .6s var(--ease)}
+#showcase .sarrow{z-index:10}
+#showcase .sarrow.prev{left:-8px}#showcase .sarrow.next{right:calc(clamp(30px,6vw,96px) - 26px)}
+#showcase .sdots{right:clamp(30px,6vw,96px);bottom:26px}
+#showcase .sbar{left:6px;right:clamp(30px,6vw,96px);bottom:52px;border-radius:99px;overflow:hidden}
+@media(max-width:900px){#showcase .slider{padding:6px 34px 76px 2px}#showcase .slides{aspect-ratio:4/4.4}
+#showcase .slide.pos1{transform:translate(14px,12px) rotate(1.7deg) scale(.97)}
+#showcase .slide.pos2{transform:translate(26px,24px) rotate(3.4deg) scale(.94)}
+#showcase .slide.pos3{transform:translate(37px,35px) rotate(5deg) scale(.91)}
+#showcase .slide.pos4{transform:translate(47px,45px) rotate(6.4deg) scale(.88)}
+#showcase .sarrow.next{right:2px}#showcase .sdots{right:34px}#showcase .sbar{right:34px}}
