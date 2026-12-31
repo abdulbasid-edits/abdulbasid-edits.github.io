@@ -202,3 +202,16 @@ dialog a:not([hidden]){display:inline-block;margin-top:16px}
 .tlfoot span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);border:1px solid rgba(201,163,92,.4);border-radius:99px;padding:9px 16px;background:rgba(0,0,0,.3)}
 @media(max-width:900px){.tlabel{width:38px;font-size:11px}.playhead{animation-name:playheadm}@keyframes playheadm{from{left:50px}to{left:calc(100% - 4px)}}.clip{font-size:10px;padding:0 7px}.lane{height:44px}.trackrow.audio .lane{height:52px}}
 @media(prefers-reduced-motion:reduce){.playhead{animation:none;left:22%}.slide.on img{animation:none;transform:scale(1.02)}.slide .slidecap>*{opacity:1;transform:none}}
+
+/* Thumbnail design */
+.thumbgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4vw}
+.thumbcard a{position:relative;display:block;overflow:hidden;border-radius:10px;border:1px solid rgba(201,163,92,.4);box-shadow:0 34px 80px rgba(0,0,0,.55);margin-bottom:24px;aspect-ratio:16/9;background:#0c0b09}
+.thumbcard img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.6s var(--ease),filter .8s var(--ease)}
+.thumbcard a:hover img{transform:scale(1.07);filter:brightness(1.08)}
+.thumbshine{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(236,211,160,.28) 48%,transparent 62%);transform:translateX(-120%);transition:transform 1.2s var(--ease);pointer-events:none}
+.thumbcard a:hover .thumbshine{transform:translateX(120%)}
+.thumbzoom{position:absolute;right:16px;bottom:14px;font:700 11px Manrope;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);background:rgba(8,8,6,.55);border:1px solid rgba(236,211,160,.45);backdrop-filter:blur(10px);border-radius:99px;padding:8px 14px;opacity:0;transform:translateY(8px);transition:.6s var(--ease)}
+.thumbcard a:hover .thumbzoom{opacity:1;transform:none}
+.thumbcard h3{margin:10px 0 4px}
+.thumbcard p{color:var(--muted);margin:0}
+@media(max-width:900px){.thumbgrid{grid-template-columns:1fr;gap:44px}.thumbzoom{opacity:1;transform:none}}
