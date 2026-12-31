@@ -26,10 +26,10 @@ small{display:block;font:700 11px Manrope;letter-spacing:.32em;text-transform:up
 section>small::before,.copy>small::before{content:"";display:inline-block;width:34px;height:1px;background:var(--gold);vertical-align:middle;margin-right:14px;opacity:.7}
 h1,h2,h3{margin:0;font-family:Fraunces,Instrument,serif;font-weight:340;line-height:.98;letter-spacing:-.015em}
 h1 i,h2 i,h3 i{font-style:italic;font-weight:300;background:linear-gradient(105deg,#a97f3d,var(--gold2) 45%,#b98c46 70%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
-h1{font-size:clamp(76px,9.2vw,164px);margin:26px 0 30px}
-h1 .line{display:block;overflow:hidden;padding-bottom:.09em;margin-bottom:-.09em}
+h1{font-size:clamp(70px,8.6vw,154px);margin:26px 0 30px;line-height:1.04}
+h1 .line{display:block;overflow:hidden;padding:.06em .22em .16em 0;margin:-.06em -.22em -.16em 0}
 h1 .inner{display:block;transform:translateY(112%) rotate(2deg);transform-origin:left top;animation:rise 1.5s var(--ease) forwards}
-h1 .line:nth-child(2) .inner{animation-delay:.16s;margin-left:.55em}
+h1 .line:nth-child(2) .inner{animation-delay:.16s;margin-left:.38em;padding-right:.14em}
 @keyframes rise{to{transform:none}}
 .fadeup{opacity:0;transform:translateY(26px);animation:fadeup 1.3s var(--ease) forwards}
 @keyframes fadeup{to{opacity:1;transform:none}}
@@ -105,7 +105,7 @@ dialog a:not([hidden]){display:inline-block;margin-top:16px}
 @media(max-width:900px){
  .intro,.grid,.feature,.study{grid-template-columns:1fr;gap:38px}
  .intro{min-height:auto;padding:52px 0 60px}
- h1{font-size:17.5vw}h1 .line:nth-child(2) .inner{margin-left:.35em}
+ h1{font-size:16.5vw}h1 .line:nth-child(2) .inner{margin-left:.28em}
  nav{display:none}header{height:68px}.brand{font-size:20px}.contact{padding:9px 15px;font-size:11px}
  .controls{padding:16px 0}.controls button{width:38px;height:38px}.controls>div{gap:8px}.controls strong{font-size:17px}
  .open{padding:14px;line-height:38px}.open span{width:38px;height:38px}
