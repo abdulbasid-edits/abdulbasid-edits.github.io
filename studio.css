@@ -238,3 +238,85 @@ dialog a:not([hidden]){display:inline-block;margin-top:16px}
 #showcase .slide.pos3{transform:translate(37px,35px) rotate(5deg) scale(.91)}
 #showcase .slide.pos4{transform:translate(47px,45px) rotate(6.4deg) scale(.88)}
 #showcase .sarrow.next{right:2px}#showcase .sdots{right:34px}#showcase .sbar{right:34px}}
+
+/* Text-cut audit fix: no clipped type anywhere */
+html,body{overflow-x:clip}
+*,*::before,*::after{min-width:0}
+img,iframe,video{max-width:100%}
+h1,h2,h3{line-height:1.12;padding-bottom:.1em;overflow-wrap:break-word}
+h1 i,h2 i,h3 i,.slidecap strong i{padding-right:.09em;margin-right:-.09em}
+h2{font-size:clamp(44px,7vw,118px)}
+small{line-height:1.8;overflow-wrap:break-word}
+p,a,button,span,strong,em{overflow-wrap:break-word}
+header{gap:16px}.brand,.contact{white-space:nowrap;flex:none}
+nav{flex-wrap:wrap;justify-content:center}
+.intro .copy,.player,.feature>div,.grid>*,.study>*,.thumbcard,.shorts article{min-width:0}
+.marquee{padding:24px 0}.marquee div{line-height:1.35;padding-bottom:.12em}
+.controls{flex-wrap:wrap;gap:14px}.controls strong{line-height:1.2}
+.open{line-height:1.4}
+.slidecap{max-width:min(78%,760px)}
+.slidecap strong{line-height:1.1;padding-bottom:.1em}
+.slidecap small,.slidecap em{line-height:1.7}
+#showcase .slide.pos1{transform:translate(20px,16px) rotate(1.5deg) scale(.97)}
+#showcase .slide.pos2{transform:translate(38px,30px) rotate(3deg) scale(.94)}
+#showcase .slide.pos3{transform:translate(54px,43px) rotate(4.4deg) scale(.91)}
+#showcase .slide.pos4{transform:translate(68px,55px) rotate(5.6deg) scale(.88)}
+.clip{letter-spacing:.02em}
+.wave em{white-space:nowrap}
+.tlfoot span{text-align:center;line-height:1.6}
+.thumbzoom{white-space:nowrap}
+.skills div{flex-wrap:wrap;gap:8px 24px}
+.skills span{text-align:right;line-height:1.7}
+#resume .tool>div{min-width:0}
+#resume .tool strong{overflow-wrap:break-word}
+footer .mail{overflow-wrap:anywhere;line-height:1.18;padding-bottom:.12em;max-width:100%}
+footer div{flex-wrap:wrap;gap:16px 28px}
+.bar{flex-wrap:wrap;gap:12px}
+.frames button{min-width:0}
+#note{line-height:1.7}
+.under{display:inline-block;line-height:1.6}
+@media(max-width:1100px){
+ .lane{height:auto;min-height:44px;display:flex;flex-wrap:wrap;gap:6px;padding:7px;overflow:visible}
+ .trackrow.audio .lane{height:auto;min-height:52px}
+ .trackrow.audio .lane.wave{height:56px;flex-wrap:nowrap;padding:0 10px;overflow:hidden}
+ .clip{position:static;flex:none;padding:7px 11px;font-size:11px;line-height:1.3;white-space:normal}
+ .playhead{display:none}
+}
+@media(max-width:900px){
+ section,footer{width:92%}
+ h1{font-size:15.2vw}
+ h2{font-size:clamp(40px,12vw,56px);margin-bottom:38px}
+ h3{font-size:clamp(30px,9vw,44px)}
+ small{letter-spacing:.22em}
+ .brand{font-size:18px}.contact{font-size:10.5px;padding:9px 13px;letter-spacing:.08em}
+ .pill{gap:16px}
+ .cvlink,.quick{display:inline-block;margin-top:18px}
+ .slidecap{left:20px;right:64px;max-width:none;bottom:58px}
+ .slidecap strong{font-size:clamp(30px,9.5vw,42px)}
+ .slidecap small{letter-spacing:.2em}
+ #showcase .slide.pos1{transform:translate(10px,9px) rotate(1.5deg) scale(.97)}
+ #showcase .slide.pos2{transform:translate(18px,17px) rotate(3deg) scale(.94)}
+ #showcase .slide.pos3{transform:translate(25px,24px) rotate(4.4deg) scale(.91)}
+ #showcase .slide.pos4{transform:translate(31px,30px) rotate(5.6deg) scale(.88)}
+ .skills div{flex-direction:column;align-items:flex-start;gap:6px}
+ .skills span{text-align:left}
+ footer .mail{font-size:clamp(24px,7.4vw,34px)}
+ .tlhead{align-items:flex-start}
+ .tltc{font-size:14px;padding:8px 12px}
+ .thumbzoom{right:10px;bottom:10px;padding:7px 11px}
+ .controls strong{font-size:16px}
+}
+@media(max-width:430px){
+ header{padding:0 4%}
+ .brand{font-size:16.5px;gap:9px}
+ .contact{font-size:9.5px;padding:8px 10px}
+ h1{font-size:14.6vw}
+ .copy p{font-size:15.5px}
+ .pill{padding:15px 20px;font-size:13px}
+ .slidecap{left:16px;right:56px}
+ .slidecap strong{font-size:29px}
+ #resume .tool{gap:13px;padding:15px 14px}
+ #resume .tool strong{font-size:19px}
+ #resume .badge{width:52px;height:52px;font-size:21px}
+ .tlfoot span{width:100%}
+}
